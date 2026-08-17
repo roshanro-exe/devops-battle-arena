@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS gamedb;
+
+USE gamedb;
+
+CREATE TABLE IF NOT EXISTS players (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100) NOT NULL,
+    score INT DEFAULT 0
+);
